@@ -1,0 +1,430 @@
+/* src/pages/Profile.css */
+
+.profile-container {
+  min-height: 100vh;
+  background: #0a0a0f;
+  padding: 24px;
+}
+
+.profile-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ─── Loading / Error ─── */
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.error {
+  background: #3a1a1a;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* ─── Top Bar ─── */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #2a2a35;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.brand i {
+  color: #60a5fa;
+}
+
+.top-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #2a2a35;
+  color: #e0e0e0;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #60a5fa;
+  color: #0a0a0f;
+}
+.btn-primary:hover {
+  background: #4b8ed9;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: #fff;
+}
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #2a2a35;
+}
+.btn-outline:hover {
+  background: #1e1e2a;
+}
+
+/* ─── Role Switcher ─── */
+.role-switcher {
+  display: flex;
+  gap: 4px;
+  background: #12121a;
+  border-radius: 10px;
+  border: 1px solid #2a2a35;
+  padding: 4px;
+  margin-bottom: 20px;
+  width: fit-content;
+}
+
+.role-switcher .role-btn {
+  padding: 6px 18px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #8888a0;
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.role-switcher .role-btn.active {
+  background: #2a2a35;
+  color: #e0e0e0;
+}
+.role-switcher .role-btn:hover:not(.active) {
+  color: #fff;
+}
+
+/* ─── Profile Cards ─── */
+.profile-card {
+  background: #16161f;
+  border: 1px solid #2a2a35;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #2a2a35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #60a5fa;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.profile-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-info h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.user-info .email {
+  color: #8888a0;
+  font-size: 14px;
+}
+
+.user-info .roles {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.role-badge.landlord {
+  background: #1a2a3a;
+  color: #60a5fa;
+}
+
+.role-badge.tenant {
+  background: #1a3a2a;
+  color: #4ade80;
+}
+
+.role-badge.verified {
+  background: #2a2a2a;
+  color: #8888a0;
+}
+
+/* ─── Section Titles ─── */
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.section-title i {
+  margin-right: 8px;
+  color: #60a5fa;
+}
+
+/* ─── Detail Grid ─── */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #1a1a2a;
+  font-size: 14px;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.detail-item .label {
+  color: #8888a0;
+  font-weight: 500;
+}
+
+.detail-item .value {
+  color: #e0e0e0;
+  font-weight: 400;
+  text-align: right;
+  word-break: break-word;
+  max-width: 60%;
+}
+
+.detail-item .value.green {
+  color: #4ade80;
+}
+
+.detail-item .value img {
+  vertical-align: middle;
+}
+
+/* ─── Tenant List (legacy) ─── */
+.tenant-list .tenant-entry {
+  border-bottom: 1px solid #2a2a35;
+  padding: 12px 0;
+}
+
+.tenant-list .tenant-entry:last-child {
+  border-bottom: none;
+}
+
+.tenant-list .tenant-entry .tenant-name {
+  font-weight: 500;
+  color: #fff;
+}
+
+.tenant-list .tenant-entry .tenant-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+  color: #a0a0b0;
+  margin-top: 4px;
+}
+
+.tenant-list .tenant-entry .tenant-details span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tenant-list .tenant-entry .tenant-details .status-active {
+  color: #4ade80;
+}
+.tenant-list .tenant-entry .tenant-details .status-past {
+  color: #8888a0;
+}
+.tenant-list .tenant-entry .tenant-details .status-pending {
+  color: #fbbf24;
+}
+.tenant-list .tenant-entry .tenant-details .status-evicted {
+  color: #ef4444;
+}
+
+/* ─── Modal ─── */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background: #16161f;
+  border: 1px solid #2a2a35;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 480px;
+  width: 100%;
+}
+
+.modal h3 {
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.modal .form-group {
+  margin-bottom: 14px;
+}
+
+.modal .form-group label {
+  display: block;
+  color: #c0c0d0;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.modal .form-group input,
+.modal .form-group textarea {
+  width: 100%;
+  padding: 8px 12px;
+  background: #0e0e16;
+  border: 1px solid #2a2a35;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.modal .form-group textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.modal .error {
+  background: #3a1a1a;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .detail-item .value {
+    text-align: left;
+    max-width: 100%;
+  }
+
+  .user-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .role-switcher {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-container {
+    padding: 12px;
+  }
+
+  .profile-card {
+    padding: 16px;
+  }
+
+  .modal {
+    padding: 16px;
+  }
+}

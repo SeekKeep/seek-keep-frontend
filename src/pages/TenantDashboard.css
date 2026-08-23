@@ -1,0 +1,147 @@
+.tenant-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.tenant-dashboard .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tenant-dashboard .stat-card {
+  background: #16161f;
+  border: 1px solid #2a2a35;
+  border-radius: 10px;
+  padding: 12px 14px;
+  text-align: center;
+}
+
+.tenant-dashboard .stat-card .icon {
+  font-size: 18px;
+  color: #60a5fa;
+  margin-bottom: 4px;
+}
+
+.tenant-dashboard .stat-card .num {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.tenant-dashboard .stat-card .label {
+  font-size: 12px;
+  color: #8888a0;
+  margin-top: 2px;
+}
+
+.tenant-dashboard .tabs {
+  display: flex;
+  gap: 2px;
+  border-bottom: 1px solid #2a2a35;
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+.tenant-dashboard .tabs .tab {
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #8888a0;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tenant-dashboard .tabs .tab:hover {
+  color: #e0e0e0;
+}
+
+.tenant-dashboard .tabs .tab.active {
+  color: #60a5fa;
+  border-bottom-color: #60a5fa;
+}
+
+.tenant-dashboard .card {
+  background: #16161f;
+  border: 1px solid #2a2a35;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+
+.tenant-dashboard .card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tenant-dashboard .card h3 i {
+  color: #60a5fa;
+}
+
+.tenant-dashboard .table-wrap {
+  overflow-x: auto;
+}
+
+.tenant-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tenant-dashboard table th {
+  text-align: left;
+  padding: 8px 0 6px;
+  font-weight: 500;
+  color: #8888a0;
+  border-bottom: 1px solid #2a2a35;
+}
+
+.tenant-dashboard table td {
+  padding: 8px 0;
+  border-bottom: 1px solid #1a1a2a;
+}
+
+.tenant-dashboard table tr:last-child td {
+  border-bottom: none;
+}
+
+.tenant-dashboard .badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.tenant-dashboard .badge-current { background: #1a3a2a; color: #4ade80; }
+.tenant-dashboard .badge-checked_out { background: #2a2a2a; color: #8888a0; }
+.tenant-dashboard .badge-cancelled { background: #3a1a1a; color: #ef4444; }
+.tenant-dashboard .badge-pending { background: #3a2a1a; color: #fbbf24; }
+.tenant-dashboard .badge-active { background: #1a3a2a; color: #4ade80; }
+.tenant-dashboard .badge-inactive { background: #2a2a2a; color: #8888a0; }
+.tenant-dashboard .badge-approved { background: #1a3a2a; color: #4ade80; }
+.tenant-dashboard .badge-rejected { background: #3a1a1a; color: #ef4444; }
+
+.tenant-dashboard .empty {
+  padding: 20px;
+  text-align: center;
+  color: #8888a0;
+}
+
+.tenant-dashboard .loading {
+  padding: 20px;
+  text-align: center;
+  color: #a0a0b0;
+}

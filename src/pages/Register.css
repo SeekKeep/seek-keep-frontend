@@ -1,0 +1,120 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a0a0f;
+  padding: 20px;
+}
+
+.register-card {
+  background: #16161f;
+  padding: 32px 28px;
+  border-radius: 16px;
+  border: 1px solid #2a2a35;
+  width: 100%;
+  max-width: 420px;
+}
+
+.register-card h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+}
+
+.register-card h1 i {
+  color: #4ade80;
+}
+
+.register-card .subtitle {
+  color: #8888a0;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.register-card .error {
+  background: #3a1a1a;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.register-card .form-group {
+  margin-bottom: 12px;
+}
+
+.register-card .form-group input {
+  width: 100%;
+  padding: 10px 14px;
+  background: #0e0e16;
+  border: 1px solid #2a2a35;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-size: 14px;
+  transition: border 0.2s;
+  outline: none;
+}
+
+.register-card .form-group input:focus {
+  border-color: #4ade80;
+}
+
+.register-card .checkbox-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.register-card .checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #a0a0b0;
+  cursor: pointer;
+}
+
+.register-card .checkbox-group input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #4ade80;
+  cursor: pointer;
+}
+
+.register-card .btn-register {
+  width: 100%;
+  padding: 12px;
+  background: #4ade80;
+  color: #0a0a0f;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.register-card .btn-register:hover {
+  background: #3ab86a;
+}
+
+.register-card .footer-text {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #8888a0;
+}
+
+.register-card .footer-text a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.register-card .footer-text a:hover {
+  text-decoration: underline;
+}
