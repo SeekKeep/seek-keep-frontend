@@ -43,9 +43,6 @@ function AppRoutes() {
       <Route path="/applications/:id/review" element={<ApplicationReview />} />
       <Route path="/leases" element={<LeasesPage />} />
       <Route path="/leases/:id" element={<TenantLeaseDetail />} />
-
-
-
     </Routes>
   );
 }
